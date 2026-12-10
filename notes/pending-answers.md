@@ -20,8 +20,18 @@ Posted on Facebook + X 2026-12-09 (posts/2026-12-09-question-completion.png). �
 - الحل: البخيل همّه في الدنيا جمع المال، ويُحاسَب في الآخرة على منعه (حبسه عن حقه). باقي الخيارات تخالف معنى البخل (الإنفاق، التبذير، الصدقات).
 - Source: real Sabbaq seed question (qudurat.verbal.sentence_completion), used as-is.
 
+## 2026-12-10 — سؤال اليوم (قدرات كمّي، الأنماط والمتتاليات)
+Scheduled on Facebook + X for 2026-12-10 11:45 KSA (posts/2026-12-10-question-sequence.png). Promised: "والحل بكرة". Reveal in the next post (2026-12-11).
+
+- السؤال: أوجد الحد التالي: ٣، ٥، ٩، ١٧، ٣٣، ...
+- الخيارات: أ) ٦٠  ب) ٦٢  ج) ٦٣  د) ٦٥
+- الإجابة: د) ٦٥
+- الحل: الفروق تتضاعف (٢، ٤، ٨، ١٦) فالفرق التالي ٣٢ ← ٣٣ + ٣٢ = ٦٥
+- Source: real Sabbaq seed question (qudurat.quant.patterns_sequences, medium), used as-is.
+
 ## Hossam's style notes (2026-12-09)
 - Answer posts: no "trap"/"طاح في الفخ" angle; keep a short one-line solution on the image, no extra tip box.
 - Mention that explanations come from مساعد سبّاق الذكي (trained on top teachers' methods and best books) in answer posts.
 - Captions concise; end question/answer posts with "كل يوم سؤال جديد… خلّك متابع 🔔" style CTA.
 - Questions come from the Supabase export (seed questions inside generated_questions.prompt_used); fix broken distractors if needed.
+- Hashtags (2026-12-10): use a fuller set covering exam, section, student-level and engagement tags (e.g. #سبّاق #سؤال_اليوم #تحدي #القدرات #اختبار_القدرات #القدرات_العامة #قدرات #كمي #قدرات_كمي #رياضيات #قياس #هيئة_تقويم_التعليم #ثالث_ثانوي #طلاب_ثانوي), especially on X; keep X under 280.
