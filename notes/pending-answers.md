@@ -12,7 +12,7 @@ Posted on Facebook 2026-12-08. ✅ REVEALED 2026-12-09 on Facebook + X (posts/20
 Note: Buffer's first comment needs a paid plan, so answers go in the next day's post.
 
 ## 2026-12-09 — سؤال اليوم (قدرات لفظي، إكمال الجمل)
-Posted on Facebook + X 2026-12-09 (posts/2026-12-09-question-completion.png). Promised: "والحل بكرة". Reveal in the next post (2026-12-10).
+Posted on Facebook + X 2026-12-09 (posts/2026-12-09-question-completion.png). ✅ REVEALED 2026-12-10 on Facebook + X (posts/2026-12-10-answer-completion.png). Nothing pending.
 
 - السؤال: لم أرَ أشقى بماله من البخيل، لأنه في الدنيا يهتم ... وفي الآخرة يُحاسَب على ... .
 - الخيارات: أ) بإحصائه – صدقاته  ب) بتخزينه – تبذيره  ج) بإنفاقه – أفعاله  د) بجمعه – منعه
