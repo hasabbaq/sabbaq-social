@@ -21,7 +21,7 @@ Posted on Facebook + X 2026-12-09 (posts/2026-12-09-question-completion.png). �
 - Source: real Sabbaq seed question (qudurat.verbal.sentence_completion), used as-is.
 
 ## 2026-12-10 — سؤال اليوم (قدرات كمّي، الأنماط والمتتاليات)
-Scheduled on Facebook + X for 2026-12-10 11:45 KSA (posts/2026-12-10-question-sequence.png). Promised: "والحل بكرة". Reveal in the next post (2026-12-11).
+Posted on Facebook + X 2026-12-10 (posts/2026-12-10-question-sequence.png). ✅ REVEALED 2026-12-13 on Facebook + X (posts/2026-12-13-answer-sequence.png, headline «حل تحدي المتتالية» since it was 3 days late). Nothing pending.
 
 - السؤال: أوجد الحد التالي: ٣، ٥، ٩، ١٧، ٣٣، ...
 - الخيارات: أ) ٦٠  ب) ٦٢  ج) ٦٣  د) ٦٥
