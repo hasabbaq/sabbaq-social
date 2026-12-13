@@ -29,6 +29,19 @@ Posted on Facebook + X 2026-12-10 (posts/2026-12-10-question-sequence.png). ✅ 
 - الحل: الفروق تتضاعف (٢، ٤، ٨، ١٦) فالفرق التالي ٣٢ ← ٣٣ + ٣٢ = ٦٥
 - Source: real Sabbaq seed question (qudurat.quant.patterns_sequences, medium), used as-is.
 
+## 2026-12-13 — سؤال اليوم (قدرات كمّي، الهندسة والإحداثيات)
+Scheduled on Facebook + X for 2026-12-13 11:15 KSA (posts/2026-12-13-question-rectangles.png). Promised: "والحل بكرة". Reveal in the next post (2026-12-14).
+
+- السؤال: كم عدد المستطيلات في الشكل؟ (مستطيل مقسّم بـ ٤ خطوط رأسية إلى ٥ أقسام — الشكل مرسوم من وصف السؤال)
+- الخيارات: أ) ٦  ب) ١٠  ج) ١٥  د) ٢٠
+- الإجابة: ج) ١٥
+- الحل: كل مستطيل يتحدد باختيار خطين رأسيين من ٦ خطوط ← ٥ + ٤ + ٣ + ٢ + ١ = ١٥
+- Source: real Sabbaq seed question (qudurat.quant.geometry_coordinates, hard), used as-is.
+
+## Hossam's notes (2026-12-13)
+- Question of the day: Qudurat only (no Tahsili). Geometry is welcome; if the question has no image, draw the shape from its description.
+- Daily runs now continue inside one chat (send_later chain) instead of a fresh session each day.
+
 ## Hossam's style notes (2026-12-09)
 - Answer posts: no "trap"/"طاح في الفخ" angle; keep a short one-line solution on the image, no extra tip box.
 - Mention that explanations come from مساعد سبّاق الذكي (trained on top teachers' methods and best books) in answer posts.
