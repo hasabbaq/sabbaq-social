@@ -30,7 +30,7 @@ Posted on Facebook + X 2026-12-10 (posts/2026-12-10-question-sequence.png). ✅ 
 - Source: real Sabbaq seed question (qudurat.quant.patterns_sequences, medium), used as-is.
 
 ## 2026-12-13 — سؤال اليوم (قدرات كمّي، الهندسة والإحداثيات)
-Scheduled on Facebook + X for 2026-12-13 11:15 KSA (posts/2026-12-13-question-rectangles.png). Promised: "والحل بكرة". Reveal in the next post (2026-12-14).
+Scheduled on Facebook + X for 2026-12-13 11:15 KSA (posts/2026-12-13-question-rectangles.png). ✅ REVEALED 2026-12-14 on Facebook + X (posts/2026-12-14-answer-rectangles.png). Nothing pending.
 
 - السؤال: كم عدد المستطيلات في الشكل؟ (مستطيل مقسّم بـ ٤ خطوط رأسية إلى ٥ أقسام — الشكل مرسوم من وصف السؤال)
 - الخيارات: أ) ٦  ب) ١٠  ج) ١٥  د) ٢٠
