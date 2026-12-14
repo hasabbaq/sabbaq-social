@@ -48,3 +48,13 @@ Scheduled on Facebook + X for 2026-12-13 11:15 KSA (posts/2026-12-13-question-re
 - Captions concise; end question/answer posts with "كل يوم سؤال جديد… خلّك متابع 🔔" style CTA.
 - Questions come from the Supabase export (seed questions inside generated_questions.prompt_used); fix broken distractors if needed.
 - Hashtags (2026-12-10): use a fuller set covering exam, section, student-level and engagement tags (e.g. #سبّاق #سؤال_اليوم #تحدي #القدرات #اختبار_القدرات #القدرات_العامة #قدرات #كمي #قدرات_كمي #رياضيات #قياس #هيئة_تقويم_التعليم #ثالث_ثانوي #طلاب_ثانوي), especially on X; keep X under 280.
+
+## 2026-12-14 — سؤال اليوم (قدرات كمّي، مسائل كلامية)
+Scheduled on Facebook + X for 2026-12-14 12:20 KSA (posts/2026-12-14-question-parking.png). Promised: "والحل بكرة". Reveal in the next post (2026-12-15).
+
+- السؤال: يدفع شخص في موقف سيارات ريالين لكل ساعة أو جزء من الساعة، فإذا وقف الساعة ٨:٠٥ صباحاً وخرج الساعة ١١:٤٥ صباحاً، فكم المبلغ الذي سيدفعه؟
+- الخيارات: أ) ٣  ب) ٤  ج) ٧  د) ٨
+- الإجابة: د) ٨ ريالات
+- الحل: المدة ٣ ساعات و٤٠ دقيقة، وجزء الساعة يُحسب ساعة كاملة ← ٤ ساعات × ٢ = ٨
+- Source: real Sabbaq seed question (qudurat.quant.word_problems, medium); image wording shortened to Saudi dialect, numbers/options as-is.
+- Hossam rejected the verbal analogy seed خشب : نجار ("bad question") on 2026-12-14 — avoid it.
