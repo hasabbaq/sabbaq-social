@@ -50,7 +50,7 @@ Scheduled on Facebook + X for 2026-12-13 11:15 KSA (posts/2026-12-13-question-re
 - Hashtags (2026-12-10): use a fuller set covering exam, section, student-level and engagement tags (e.g. #سبّاق #سؤال_اليوم #تحدي #القدرات #اختبار_القدرات #القدرات_العامة #قدرات #كمي #قدرات_كمي #رياضيات #قياس #هيئة_تقويم_التعليم #ثالث_ثانوي #طلاب_ثانوي), especially on X; keep X under 280.
 
 ## 2026-12-14 — سؤال اليوم (قدرات كمّي، مسائل كلامية)
-Scheduled on Facebook + X for 2026-12-14 12:20 KSA (posts/2026-12-14-question-parking.png). Promised: "والحل بكرة". Reveal in the next post (2026-12-15).
+Scheduled on Facebook + X for 2026-12-14 12:20 KSA (posts/2026-12-14-question-parking.png). ✅ REVEALED 2026-12-15 on Facebook + X (posts/2026-12-15-answer-parking.png). Nothing pending.
 
 - السؤال: يدفع شخص في موقف سيارات ريالين لكل ساعة أو جزء من الساعة، فإذا وقف الساعة ٨:٠٥ صباحاً وخرج الساعة ١١:٤٥ صباحاً، فكم المبلغ الذي سيدفعه؟
 - الخيارات: أ) ٣  ب) ٤  ج) ٧  د) ٨
