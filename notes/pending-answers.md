@@ -58,3 +58,12 @@ Scheduled on Facebook + X for 2026-12-14 12:20 KSA (posts/2026-12-14-question-pa
 - الحل: المدة ٣ ساعات و٤٠ دقيقة، وجزء الساعة يُحسب ساعة كاملة ← ٤ ساعات × ٢ = ٨
 - Source: real Sabbaq seed question (qudurat.quant.word_problems, medium); image wording shortened to Saudi dialect, numbers/options as-is.
 - Hossam rejected the verbal analogy seed خشب : نجار ("bad question") on 2026-12-14 — avoid it.
+
+## 2026-12-15 — سؤال اليوم (قدرات كمّي، الأعداد والعمليات — مقارنة)
+Posted on Facebook + X 2026-12-15 (posts/2026-12-15-question-compare-sqrt.png). Promised: "والحل بكرة". Reveal in the next post (2026-12-16).
+
+- السؤال: قارن بين: القيمة الأولى: √(١٠٠ + ٩) — القيمة الثانية: ١٠ + ٣
+- الخيارات: أ) القيمة الأولى أكبر  ب) القيمة الثانية أكبر  ج) القيمتان متساويتان  د) المعطيات غير كافية
+- الإجابة: ب) القيمة الثانية أكبر
+- الحل: √(١٠٠ + ٩) = √١٠٩ ≈ ١٠٫٤ أقل من ١٣ (الجذر لا يتوزع على الجمع: √(أ+ب) ≠ √أ + √ب)
+- Source: real Sabbaq seed question (qudurat.quant.numbers_operations, medium), used as-is. Math rendered LTR with overline radical.
