@@ -60,7 +60,7 @@ Scheduled on Facebook + X for 2026-12-14 12:20 KSA (posts/2026-12-14-question-pa
 - Hossam rejected the verbal analogy seed خشب : نجار ("bad question") on 2026-12-14 — avoid it.
 
 ## 2026-12-15 — سؤال اليوم (قدرات كمّي، الأعداد والعمليات — مقارنة)
-Posted on Facebook + X 2026-12-15 (posts/2026-12-15-question-compare-sqrt.png). Promised: "والحل بكرة". Reveal in the next post (2026-12-16).
+Posted on Facebook + X 2026-12-15 (posts/2026-12-15-question-compare-sqrt.png). ✅ REVEALED 2026-12-16 on Facebook + X (posts/2026-12-16-answer-compare-sqrt.png). Nothing pending.
 
 - السؤال: قارن بين: القيمة الأولى: √(١٠٠ + ٩) — القيمة الثانية: ١٠ + ٣
 - الخيارات: أ) القيمة الأولى أكبر  ب) القيمة الثانية أكبر  ج) القيمتان متساويتان  د) المعطيات غير كافية
